@@ -1,0 +1,16 @@
+<div class="container mt-5">
+<h1>LAPTOP-SHOP</h1>
+  <h2 class="text-center mb-4">Nos produits</h2>
+  <div class="row" *ngIf="products$ | async as products">
+    <div class="col-md-3 mb-4" *ngFor="let product of products">
+      <div class="card h-100">
+        <img src="67b.jpg" class="card-img-top" alt="{{ product.name }}">
+        <div class="card-body">
+          <h5 class="card-title">{{ product.name }}</h5>
+          <p class="card-text"> {{ product.price }} DH</p>
+          <button class="btn btn-primary btn-sm w-100">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
